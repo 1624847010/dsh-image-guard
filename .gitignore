@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.tgz
+*.zip
+.env*
+coverage/
+# Legacy preload experiments; not part of the Cordis bundle
+/hook.mjs
+/launch.mjs

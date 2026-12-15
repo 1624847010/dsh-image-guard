@@ -1,0 +1,4 @@
+- insert:
+    - id: image-guard
+      name: dsh-image-guard
+      inject: [attachments, llm]

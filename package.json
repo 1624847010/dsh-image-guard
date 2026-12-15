@@ -1,0 +1,17 @@
+{
+  "name": "dsh-image-guard",
+  "version": "2.1.0",
+  "description": "保留 PNG/JPEG 原图并转换 OpenAI 请求中的 WebP",
+  "dsh": {"bundle":{"patch":"./cordis.patch.yml"}},
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": ["index.mjs","adapter-v1.mjs","runtime.mjs","guard.mjs","cordis.patch.yml"],
+  "type": "module",
+  "engines": {
+    "node": ">=22.15", "dsh": "^0.3.0-rc.2 || 0.2.2-rc.5"
+  },
+  "scripts": {
+    "test": "node run-tests.mjs",
+    "test:native": "node run-tests.mjs native-test.mjs"
+  }
+}
